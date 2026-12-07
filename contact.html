@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Haley R. Wang, Ph.D.</title>
+  <meta name="description" content="Contact Haley R. Wang for clinical consultation and training, or research and technical consulting.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Haley R. Wang, Ph.D.">
+  <meta property="og:title" content="Contact | Haley R. Wang, Ph.D.">
+  <meta property="og:description" content="Contact Haley R. Wang for clinical consultation and training, or research and technical consulting.">
+  <meta property="og:image" content="https://drhaleywang.com/images/headshot.jpg">
+  <link rel="icon" href="images/logo-green.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/logo-green.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ===== Header (same on every page) ===== -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo-green.png" alt="" width="34" height="34">Haley R. Wang<span>, Ph.D.</span></a>
+    <nav class="site-nav" aria-label="Main">
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="clinical.html">Clinical</a>
+        <a href="talks.html">Talks</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap reveal">
+    <h1>Get in touch</h1>
+    <p>Choose the form that best fits your inquiry.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:24px">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <!-- ===== Clinical ===== -->
+      <article class="contact-card reveal" id="clinical">
+        <h2>Clinical consultation and training</h2>
+        <p class="muted">For clinics, programs, and providers.</p>
+
+        <!-- To send messages directly from the page, put a form-service URL in data-endpoint (e.g. https://formspree.io/f/xxxxxxx). Left empty, the form opens the visitor's email app instead. -->
+        <form class="contact-form" data-endpoint="" data-subject="Clinical inquiry" novalidate>
+          <div class="field-row">
+            <label>Name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Organization<input name="organization" type="text" autocomplete="organization"></label>
+          <label>Inquiry type
+            <select name="inquiry">
+              <option>Training, seminar, or didactic</option>
+              <option>Clinical consultation</option>
+              <option>General question</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="6" required placeholder="Your audience or setting, and what you have in mind"></textarea></label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <a class="email-link" href="mailto:haleywang@ucla.edu?subject=Clinical%20inquiry">or email directly</a>
+          </div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="notice">
+          <p><strong>Please do not include identifying health information.</strong> Messages are not monitored for emergencies. If you are in crisis, call or text <a href="tel:988">988</a>, call 911, or go to the nearest emergency room.</p>
+        </div>
+      </article>
+
+      <!-- ===== Research / technical ===== -->
+      <article class="contact-card reveal" id="research">
+        <h2>Research and technical consulting</h2>
+        <p class="muted">For academic, industry, and media partners.</p>
+
+        <form class="contact-form" data-endpoint="" data-subject="Research / consulting inquiry" novalidate>
+          <div class="field-row">
+            <label>Name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <label>Affiliation<input name="affiliation" type="text" autocomplete="organization"></label>
+          <label>Inquiry type
+            <select name="inquiry">
+              <option>Research collaboration</option>
+              <option>Neuroimaging or data analysis consulting</option>
+              <option>Technology and mental health</option>
+              <option>Speaking engagement</option>
+              <option>Media inquiry</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="6" required placeholder="A short description of the project or request"></textarea></label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <a class="email-link" href="mailto:haleywang@ucla.edu?subject=Research%20%2F%20consulting%20inquiry">or email directly</a>
+          </div>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </article>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== Footer (same on every page) ===== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>NIMH T32 Postdoctoral Fellow, Semel Institute for Neuroscience and Human Behavior, UCLA. Los Angeles, California.</p>
+      <p><a href="mailto:haleywang@ucla.edu">haleywang@ucla.edu</a></p>
+    </div>
+    <ul>
+      <li><a href="https://scholar.google.com/citations?hl=en&amp;user=fEfwzE8AAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-8042-8343">ORCID</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Wang+Haley+R%5BAuthor%5D">PubMed</a></li>
+      <li><a href="https://github.com/haleyrwang">GitHub</a></li>
+      <li><a href="https://twitter.com/HaleyRWang">X / Twitter</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="copy">&copy; 2026 Haley R. Wang</p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
