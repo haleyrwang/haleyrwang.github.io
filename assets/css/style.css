@@ -209,7 +209,25 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; line-heig
 .notice p { margin: 0 0 8px; }
 .notice p:last-child { margin: 0; }
 .notice strong { color: var(--ink); }
-.contact-direct { margin-top: 32px; color: var(--muted); }
+.contact-form { display: grid; gap: 14px; margin-top: 20px; }
+.contact-form label { display: grid; gap: 6px; font-size: .88rem; font-weight: 500; color: var(--ink); }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.contact-form input, .contact-form select, .contact-form textarea {
+  font: inherit; font-size: .95rem; font-weight: 400; color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; width: 100%; transition: border-color .2s ease, box-shadow .2s ease;
+}
+.contact-form textarea { resize: vertical; min-height: 130px; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus {
+  outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); background: #fff;
+}
+.form-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 4px; }
+.form-actions .btn { cursor: pointer; font-family: inherit; }
+.form-actions .btn:disabled { opacity: .6; cursor: default; }
+.email-link { font-size: .9rem; }
+.form-status { margin: 0; font-size: .88rem; color: var(--accent-dark); min-height: 1.2em; }
+.form-status.error { color: #a3402f; }
+@media (max-width: 640px) { .field-row { grid-template-columns: 1fr; } .contact-card { padding: 24px 20px; } }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: #c9d1d9; padding: 56px 0 40px; margin-top: 40px; font-size: .95rem; }
