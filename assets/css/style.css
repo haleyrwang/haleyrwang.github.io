@@ -191,23 +191,25 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; line-heig
 .timeline .what .sub { color: var(--muted); font-size: .93rem; margin-top: 2px; }
 .timeline .what ul { margin: 6px 0 0; padding-left: 1.1em; color: var(--muted); font-size: .93rem; }
 
-/* ---------- CV ---------- */
-.cv-layout { display: grid; grid-template-columns: 220px 1fr; gap: 56px; align-items: start; }
-.cv-toc { position: sticky; top: 96px; font-size: .9rem; }
-.cv-toc p { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
-.cv-toc ul { list-style: none; padding: 0; margin: 0; border-left: 1px solid var(--line); }
-.cv-toc a { display: block; padding: 4px 0 4px 14px; margin-left: -1px; color: var(--muted); text-decoration: none; border-left: 2px solid transparent; }
-.cv-toc a:hover, .cv-toc a.active { color: var(--accent); border-left-color: var(--accent); }
-.cv-section { padding-top: 8px; margin-bottom: 56px; scroll-margin-top: 90px; }
-.cv-section > h2 { font-size: 1.6rem; padding-bottom: 12px; margin-bottom: 8px; border-bottom: 2px solid var(--ink); }
-.cv-section h3 { font-family: var(--sans); font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 28px 0 4px; }
-.cv-section .pub-list > li { padding-top: 16px; padding-bottom: 16px; }
-.cv-section .pub-list > li::before { top: 16px; font-size: 1.1rem; }
-.cv-section .pub-title { font-size: 1.05rem; }
-.cv-compact .pub-list > li { padding-left: 44px; }
-.cv-compact .pub-list > li p { font-size: .9rem; color: var(--muted); margin: 0; }
-.cv-compact .pub-list > li p strong { color: var(--ink); }
-.note { font-size: .9rem; color: var(--muted); }
+/* ---------- Clinical page ---------- */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+.two-col h3 { margin-bottom: 14px; }
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: .9rem; }
+
+/* ---------- Contact page ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.contact-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); scroll-margin-top: 90px; }
+.contact-card h2 { font-size: 1.6rem; }
+.contact-card .btn-row { margin: 20px 0 0; }
+.check-list { list-style: none; padding: 0; margin: 0 0 16px; }
+.check-list li { position: relative; padding-left: 26px; margin-bottom: 8px; }
+.check-list li::before { content: ""; position: absolute; left: 2px; top: .55em; width: 12px; height: 7px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
+.notice { margin-top: 24px; padding: 16px 18px; background: var(--tint); border-radius: 10px; font-size: .88rem; color: var(--muted); }
+.notice p { margin: 0 0 8px; }
+.notice p:last-child { margin: 0; }
+.notice strong { color: var(--ink); }
+.contact-direct { margin-top: 32px; color: var(--muted); }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: #c9d1d9; padding: 56px 0 40px; margin-top: 40px; font-size: .95rem; }
@@ -238,9 +240,7 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; line-heig
   .hero { padding: 40px 0 56px; }
   .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
   .portrait { justify-self: start; max-width: 280px; order: -1; }
-  .card-grid, .news-grid, .figure-row.two { grid-template-columns: 1fr; }
-  .cv-layout { grid-template-columns: 1fr; gap: 0; }
-  .cv-toc { display: none; }
+  .card-grid, .news-grid, .figure-row.two, .two-col, .contact-grid { grid-template-columns: 1fr; }
   .site-footer .wrap { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
@@ -256,13 +256,12 @@ figcaption { font-size: .88rem; color: var(--muted); margin-top: 10px; line-heig
 
 /* ---------- Print (CV prints cleanly) ---------- */
 @media print {
-  .site-header, .site-footer, .cv-toc, .btn-row { display: none; }
+  .site-header, .site-footer, .btn-row { display: none; }
   body { background: #fff; font-size: 11pt; }
-  .cv-layout { display: block; }
   .js .reveal { opacity: 1; transform: none; }
   a { color: inherit; text-decoration: none; }
 }
 
 /* Keep grid/flex children from forcing horizontal scroll on small screens. */
-.hero .wrap > *, .card-grid > *, .news-grid > *, .figure-row > *, .cv-layout > *, .timeline > li > * { min-width: 0; }
+.hero .wrap > *, .card-grid > *, .news-grid > *, .figure-row > *, .timeline > li > * { min-width: 0; }
 body { overflow-wrap: break-word; }

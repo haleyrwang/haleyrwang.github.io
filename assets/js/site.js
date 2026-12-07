@@ -21,19 +21,4 @@
     items.forEach(function (el) { io.observe(el); });
   }
 
-  // CV page: highlight the current section in the side menu.
-  var tocLinks = document.querySelectorAll('.cv-toc a');
-  if (tocLinks.length && 'IntersectionObserver' in window) {
-    var byId = {};
-    tocLinks.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting && byId[e.target.id]) {
-          tocLinks.forEach(function (a) { a.classList.remove('active'); });
-          byId[e.target.id].classList.add('active');
-        }
-      });
-    }, { rootMargin: '-20% 0px -70% 0px' });
-    document.querySelectorAll('.cv-section[id]').forEach(function (s) { spy.observe(s); });
-  }
 })();
