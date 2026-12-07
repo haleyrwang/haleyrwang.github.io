@@ -66,8 +66,9 @@ strong { font-weight: 600; }
 }
 .site-header.scrolled { border-bottom-color: var(--line); box-shadow: 0 4px 18px rgba(27, 36, 48, .04); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 68px; flex-wrap: wrap; }
-.brand { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; }
-.brand span { color: var(--muted); font-weight: 400; }
+.brand { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--ink); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; }
+.brand img { width: 34px; height: 34px; border-radius: 8px; flex: none; margin-right: 10px; }
+.brand span { white-space: pre; color: var(--muted); font-weight: 400; }
 .brand:hover { color: var(--accent); }
 .site-nav { display: flex; gap: 4px; flex-wrap: wrap; }
 .site-nav a {
