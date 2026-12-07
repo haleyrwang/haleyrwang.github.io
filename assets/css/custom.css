@@ -1,0 +1,4 @@
+/* Small additions on top of the theme stylesheet (main.css). */
+figure { display: block; margin: 1.5em 0; }
+figure img { margin-bottom: 0.5em; }
+figcaption { font-size: 0.75em; color: #7a8288; }
